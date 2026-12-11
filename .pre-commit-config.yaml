@@ -16,6 +16,7 @@ repos:
     hooks:
       - id: prettier
 
+  # https://latexindentpl.readthedocs.io/en/latest/sec-appendices.html#linux
   - repo: https://github.com/cmhughes/latexindent.pl
     rev: V3.23.2
     hooks:
